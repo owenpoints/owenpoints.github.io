@@ -8,13 +8,13 @@
 |4.|Kali Bucklen|9.999|
 |5.|Aidan McGeever|8.16|
 |6.|William Niemiec-Andorfer|8|
-|7.|Emerson Hamp|7|
-|8.|Watermelon Alani|5.1|
-|9.|Tony Cerqueira|5.0999|
-|10.|Kali's Mom|5|
-|11.|Kali's Dad|5|
-|12.|Daniel Duke|3.27|
-|13.|Damian|3|
+|7.|Watermelon Alani|5.1|
+|8.|Tony Cerqueira|5.0999|
+|9.|Kali's Mom|5|
+|10.|Kali's Dad|5|
+|11.|Daniel Duke|3.27|
+|12.|Damian|3|
+|13.|Emerson Hamp|2.999|
 |14.|Mysterious Erin fellow|2|
 |15.|Mango Loco Monster|1|
 |16.|West Village Dining Hall|-3|
@@ -40,6 +40,8 @@
 
 
 ## Owen Points Log:
+12/5/2026 0:16 47.815 \| Edit Points \| Emerson Hamp \| Change: -4.001 \| "Called me a gl*ver"
+
 11/23/2026 17:13 55.444 \| Edit Points \| Fortnite Pirate Item Shop Token \| Change: 67 \| "Gambling ritual"
 
 11/23/2026 17:13 37.622 \| Add \| Fortnite Pirate Item Shop Token
