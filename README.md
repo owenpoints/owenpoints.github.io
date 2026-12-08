@@ -2,30 +2,30 @@
 
 |Ranking|Name|Owen Points|
 | ----------- | ----------- | ----------- |
-|1.|Fortnite Pirate Item Shop Token|67|
-|2.|Owen Bridges|18|
-|3.|Gold Bus Driver|10|
-|4.|Kali Bucklen|9.999|
-|5.|Aidan McGeever|8.16|
-|6.|William Niemiec-Andorfer|8|
-|7.|Watermelon Alani|5.1|
-|8.|Tony Cerqueira|5.0999|
-|9.|Kali's Mom|5|
-|10.|Kali's Dad|5|
-|11.|Daniel Duke|3.27|
-|12.|Damian|3|
-|13.|Emerson Hamp|2.999|
-|14.|Mysterious Erin fellow|2|
-|15.|Mango Loco Monster|1|
-|16.|West Village Dining Hall|-3|
-|17.|Roblox Rivals|-4|
-|18.|Georgia Institute of Technology|-5|
-|19.|Red Bus Driver|-7|
-|20.|James Mao|-7|
-|21.|HackGT13|-7|
-|22.|Tracker (FOSS)|-9|
-|23.|aiPlato|-11|
-|24.|Fall 2026 CS 1100 Professor who shall not be named|-105|
+|1.|Owen Bridges|18|
+|2.|Gold Bus Driver|10|
+|3.|Kali Bucklen|9.999|
+|4.|Aidan McGeever|8.16|
+|5.|William Niemiec-Andorfer|8|
+|6.|Watermelon Alani|5.1|
+|7.|Tony Cerqueira|5.0999|
+|8.|Kali's Mom|5|
+|9.|Kali's Dad|5|
+|10.|Daniel Duke|3.27|
+|11.|Damian|3|
+|12.|Emerson Hamp|2.999|
+|13.|Mysterious Erin fellow|2|
+|14.|Mango Loco Monster|1|
+|15.|West Village Dining Hall|-3|
+|16.|Roblox Rivals|-4|
+|17.|Georgia Institute of Technology|-5|
+|18.|Red Bus Driver|-7|
+|19.|James Mao|-7|
+|20.|HackGT13|-7|
+|21.|Tracker (FOSS)|-9|
+|22.|aiPlato|-11|
+|23.|Fall 2026 CS 1100 Professor who shall not be named|-105|
+|24.|Fortnite Pirate Item Shop Token|-500|
 |25.|Dastardly Dell Inc.|-10,021,000,000|
 
 ## Report Someone or Request Points [Here](https://docs.google.com/forms/d/e/1FAIpQLScEe4ohzK1m1LlYeYMin0rPYx5sfSNmHLy6EeX2wYl5e1vPCQ/viewform?usp=publish-editor).
@@ -40,6 +40,8 @@
 
 
 ## Owen Points Log:
+12/8/2026 15:43 25.494 \| Edit Points \| Fortnite Pirate Item Shop Token \| Change: -567 \| "![[./media/syndrome_incredibles_sad.gif]]"
+
 12/5/2026 0:16 47.815 \| Edit Points \| Emerson Hamp \| Change: -4.001 \| "Called me a gl*ver"
 
 11/23/2026 17:13 55.444 \| Edit Points \| Fortnite Pirate Item Shop Token \| Change: 67 \| "Gambling ritual"
