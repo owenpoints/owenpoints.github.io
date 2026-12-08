@@ -40,7 +40,7 @@
 
 
 ## Owen Points Log:
-12/8/2026 15:43 25.494 \| Edit Points \| Fortnite Pirate Item Shop Token \| Change: -567 \| "![[./media/syndrome_incredibles_sad.gif]]"
+12/8/2026 15:43 25.494 \| Edit Points \| Fortnite Pirate Item Shop Token \| Change: -567 \| "![syndrome meme](./media/syndrome_incredibles_sad.gif)"
 
 12/5/2026 0:16 47.815 \| Edit Points \| Emerson Hamp \| Change: -4.001 \| "Called me a gl*ver"
 
